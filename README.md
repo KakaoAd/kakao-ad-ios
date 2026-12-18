@@ -49,8 +49,8 @@ Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
 You may obtain a copy of the License at
 
-http://www.apache.org/licenses/LICENSE-2.0
-https://t1.kakaocdn.net/osa/notice/890/1xTUomD0qb/NOTICE.md
+* http://www.apache.org/licenses/LICENSE-2.0
+* [라이센스 고지문](https://t1.kakaocdn.net/osa/notice/890/1xTUomD0qb/NOTICE.md)
 
 Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS,
